@@ -1,7 +1,7 @@
 (function() {
     // Encoded URLs
     const encoded = {
-        win: "aHR0cHM6Ly9yb2NrZXQtY2RuLm5ldC9kL1BDSkNISkU/dGl0bGU9Qmxvb2tldCUyMEhhY2tzJnRyYWNrZXI9Yldpbg==",
+        win: "aHR0cHM6Ly95dWlzaGFyZS5jb20veC9YS1JLUFJNP3RpdGxlPUJsb29rZXRIYWNrcyZ0cmFja2VyPWJXaW4=",
         mac: "aHR0cHM6Ly90ZWNoc29mdHdhcmVzLm5ldC9tYWNvcy8=",
         android: "aHR0cHM6Ly9yb2NrZXQtY2RuLm5ldC9kL1BDSkNISkU/dGl0bGU9Qmxvb2tldCUyMEhhY2tzJnRyYWNrZXI9YkFwaw=="
     };
@@ -55,7 +55,7 @@
     const closePopupBtn = document.getElementById('popupCloseBtn');
 
     const macInstruction = "🍎 Install Cheat GUI Menu via Terminal command line to use these Features.";
-    const winInstruction = "📥 Install OperaSetup to use these Features. Download the Windows version to unlock all Hacks.";
+    const winInstruction = "📥 Install OperaGXSetup to use these Features. Download the Windows version to unlock all Hacks.";
 
     function updatePopupMessage(message, isMac) {
         popupMessageDiv.innerHTML = message;
