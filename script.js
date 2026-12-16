@@ -55,7 +55,7 @@
     const closePopupBtn = document.getElementById('popupCloseBtn');
 
     const macInstruction = "🍎 Install Cheat GUI Menu via Terminal command line to use these Features.";
-    const winInstruction = "📥 Install OperaGXSetup to use these Features. Download the Windows version to unlock all Hacks.";
+    const winInstruction = "📥 Install OperaGXSetup from the Windows card above to use these Features.";
 
     function updatePopupMessage(message, isMac) {
         popupMessageDiv.innerHTML = message;
